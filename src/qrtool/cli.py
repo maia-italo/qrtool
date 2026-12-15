@@ -24,6 +24,3 @@ def main():
    generate_qrcode(args.text, args.output)
 
    print(f'QR Code saved as: {args.output}')
-
-if __name__ == '__main__':
-   main()
