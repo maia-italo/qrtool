@@ -19,8 +19,17 @@ def main():
       help='Output image filename'
    )
 
+   parser.add_argument(
+      '-v',
+      '--version',
+      type=int,
+      choices=range(1, 41),
+      default=3,
+      help='QR Code version (1-40). Default: 3'
+   )
+
    args = parser.parse_args()
 
-   generate_qrcode(args.text, args.output)
+   generate_qrcode(args.text, args.output, args.version)
 
    print(f'QR Code saved as: {args.output}')

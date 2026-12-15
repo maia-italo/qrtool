@@ -1,8 +1,9 @@
 import qrcode
+from pathlib import Path
 
-def generate_qrcode(text, output="qrimg.png"):
+def generate_qrcode(text, output="qrimg.png", vers=3):
    qr = qrcode.QRCode(
-      version = 3,
+      version = vers,
       error_correction = qrcode.constants.ERROR_CORRECT_L,
       box_size=10,
       border=4,
@@ -16,4 +17,6 @@ def generate_qrcode(text, output="qrimg.png"):
       back_color="white"
    )
 
+   output = Path(output).with_suffix('.png')
+   output.parent.mkdir(parents=True, exist_ok=True)
    img.save(output)
