@@ -20,3 +20,5 @@ def generate_qrcode(text, output="qrimg.png", vers=3):
    output = Path(output).with_suffix('.png')
    output.parent.mkdir(parents=True, exist_ok=True)
    img.save(output)
+
+   return output
