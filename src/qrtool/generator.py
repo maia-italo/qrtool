@@ -1,7 +1,7 @@
 import qrcode
 from pathlib import Path
 
-def generate_qrcode(text, output="qrimg.png", vers=3):
+def generate_qrcode(text, output="qrimg.png", vers=3, color="black", back="white"):
    qr = qrcode.QRCode(
       version = vers,
       error_correction = qrcode.constants.ERROR_CORRECT_L,
@@ -13,8 +13,8 @@ def generate_qrcode(text, output="qrimg.png", vers=3):
    qr.make(fit=True)
 
    img = qr.make_image(
-      fill_color="black",
-      back_color="white"
+      fill_color=color,
+      back_color=back
    )
 
    output = Path(output).with_suffix('.png')

@@ -28,8 +28,21 @@ def main():
       help='QR Code version (1-40). Default: 3'
    )
 
+   parser.add_argument(
+      '-c',
+      '--color',
+      default='black',
+      help='Choice a color, ex: black or "#000000")'
+   )
+
+   parser.add_argument(
+      '--background',
+      default='white',
+      help='Choice the background color, ex: white or "#ffffff"'
+   )
+
    args = parser.parse_args()
 
-   generate_qrcode(args.text, args.output, args.version)
+   generate_qrcode(args.text, args.output, args.version, args.color, args.background)
 
    print(f'QR Code saved as: {args.output}')
