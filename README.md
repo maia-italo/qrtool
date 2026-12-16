@@ -26,17 +26,10 @@ Navigate to the project directory:
 cd qrtool
 ```
 
-Create and activate a virtual environment:
-
-```bash
-python -m venv .venv
-source .venv/bin/activate
-```
-
 Install the project:
 
 ```bash
-pip install -e .
+pipx install -e .
 ```
 
 ## Usage
