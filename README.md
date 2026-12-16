@@ -14,10 +14,16 @@ A simple command-line QR Code generator written in Python.
 
 ## Installation
 
+Change to temporary directory:
+
+```bash
+cd /tmp
+```
+
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/maia-italo/qrtool.git
 ```
 
 Navigate to the project directory:
